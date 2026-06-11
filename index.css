@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0f172a; /* Warna dasar Midnight Grey */
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .print\:hidden {
+    display: none !important;
+  }
+  .print\:block {
+    display: block !important;
+  }
+  .print\:border-slate-300 {
+    border-color: #cbd5e1 !important;
+  }
+  .print\:text-slate-900 {
+    color: #0f172a !important;
+  }
+}
